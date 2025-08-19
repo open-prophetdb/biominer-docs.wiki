@@ -1,1 +1,3 @@
-biominer-indexd usage
+## Introduction
+
+Index Engine for Omics Data Files.
