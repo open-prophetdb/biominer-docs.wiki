@@ -1,5 +1,5 @@
 Biominer Navigation
-## biominer-tools
+## [biominer-tools](https://github.com/open-prophetdb/biominer-docs/wiki/biominer)
 ## biominer-indexd
 ## biominer-code-execution
 ## biominer-llm
